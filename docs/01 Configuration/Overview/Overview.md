@@ -1,5 +1,10 @@
 ---
 sidebar_position: 1
+title: Configuration Overview
 ---
 
-CORA robot configuration and setup for a new robot
+## Robot configuration
+
+Use the CORA configurator to describe and set up a new robot. Start with the
+[configurator guide](./Configurator.md) to select joints, preview the arm, and
+export its configuration.

@@ -1,0 +1,50 @@
+---
+sidebar_position: 3
+title: Workflow
+---
+
+import {Pipeline} from '@site/src/components/CoraDiagrams';
+
+<div className="cora-head">
+
+<p className="cora-eyebrow">Page 03 of 03</p>
+
+# Workflow
+
+<p className="cora-intro">Designing, building and programming your own arm takes eight steps, from picking joints in the configurator to sending commands to real hardware.</p>
+
+</div>
+
+:::warning[Alpha release]
+CORA is under active development. Steps and file names may still change before the release.
+:::
+
+## What the export produces
+
+The configurator turns your joint selection and DH parameters into every file the later steps need.
+
+<Pipeline />
+
+## Steps
+
+Software and hardware run in parallel after the export: steps 3 and 5 are the hardware track, steps 4 and 6 the software track.
+
+| Step | What you do |
+|------|-------------|
+| 1. Configure | Select joints, set DH parameters and preview the 3D arm. |
+| 2. Export configuration | Generate the URDF and XACRO, MoveIt config, ros2_control YAML, Onshape document, SDK config and BOM. |
+| 3. Manufacture components | 3D print the housings and order motors and connectors. |
+| 4. Install software | Clone the repos, run `install.sh` and build the ROS 2 workspace. |
+| 5. Assemble robot | Mount the joints, wire the connectors and attach the end effector. |
+| 6. Set up robot | Deploy the URDF, SRDF and control YAML, and configure static IPs. |
+| 7. Validate in simulation | Launch Gazebo, run MoveIt and test motion plans. |
+| 8. Run on real hardware | Launch bringup, connect CoDI and send commands with the Python SDK. |
+
+Only move to step 8 once the simulation behaves as expected.
+
+## Where to go next
+
+- Assembly: [Assembly guide](<../02 Build/Assembly/Assembly.md>) and [Electrical & Connectors](<../02 Build/electrical.md>)
+- Simulation and real robot: [ROS 2 API](<../03 Control and Software/ROS2/cora_ros2.md>)
+- Commands from Python: [CoDI](<../03 Control and Software/CODI/sdk.md>)
+- Something broke: [Troubleshooting](./troubleshooting.md)

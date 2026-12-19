@@ -1,3 +1,7 @@
+---
+sidebar_position: 4
+---
+
 # Troubleshooting
 
 ## Segfault in gz_ros2_control

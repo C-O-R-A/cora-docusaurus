@@ -6,7 +6,7 @@ import type * as Preset from '@docusaurus/preset-classic';
 
 const config: Config = {
   title: 'CORA',
-  tagline: 'Configure, Build, Control',
+  tagline: 'Collaborative Open Robotic Arms',
   favicon: 'assets/logos/Light.png',
 
   // Future flags, see https://docusaurus.io/docs/api/docusaurus-config#future
@@ -74,11 +74,15 @@ const config: Config = {
     colorMode: {
       respectPrefersColorScheme: true,
     },
+    tableOfContents: {
+      minHeadingLevel: 2,
+      maxHeadingLevel: 4,
+    },
     navbar: {
       title: 'CORA',
       logo: {
-        alt: 'CORA Logo',
-        src: 'assets/logos/Light.png',
+        alt: 'CORA logo placeholder',
+        src: 'img/logo-placeholder.svg',
       },
       items: [
         {
@@ -86,6 +90,24 @@ const config: Config = {
           sidebarId: 'overviewSidebar',
           position: 'left',
           label: 'Overview',
+        },
+        {
+          type: 'docSidebar',
+          sidebarId: 'configureSidebar',
+          label: 'Configure',
+          position: 'left',
+        },
+        {
+          type: 'docSidebar',
+          sidebarId: 'buildSidebar',
+          label: 'Build',
+          position: 'left',
+        },
+        {
+          type: 'docSidebar',
+          sidebarId: 'controlSidebar',
+          label: 'Control & Software',
+          position: 'left',
         },
         {to: '/blog', label: 'Blog', position: 'left'},
         {
@@ -103,7 +125,7 @@ const config: Config = {
           items: [
             {
               label: 'Overview',
-              to: '/docs/CORA',
+              to: '/docs/Summary',
             },
           ],
         },
@@ -138,7 +160,7 @@ const config: Config = {
           ],
         },
       ],
-      copyright: `Copyright © ${new Date().getFullYear()} My Project, Inc. Built with Docusaurus.`,
+      copyright: `<span class="cora-foot-big">Configure. Build. Control.</span><br />Copyright © ${new Date().getFullYear()} CORA. Built with Docusaurus.`,
     },
     prism: {
       theme: prismThemes.github,

@@ -1,0 +1,76 @@
+<mxfile host="Electron">
+  <diagram name="CORA workflow" id="cora-workflow">
+    <mxGraphModel dx="1414" dy="861" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1400" pageHeight="400" background="none" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="g0" parent="1" style="rounded=1;arcSize=6;dashed=1;dashPattern=5 4;fillColor=#8C8CAA;fillOpacity=8;strokeColor=#6B7488;strokeWidth=1;verticalAlign=top;align=left;spacingLeft=14;spacingTop=6;fontFamily=Helvetica;fontSize=11;fontColor=#8F99AB;html=1;" value="01  CONFIGURE" vertex="1">
+          <mxGeometry height="220" width="420" x="10" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="g1" parent="1" style="rounded=1;arcSize=6;dashed=1;dashPattern=5 4;fillColor=#8C8CAA;fillOpacity=8;strokeColor=#6B7488;strokeWidth=1;verticalAlign=top;align=left;spacingLeft=14;spacingTop=6;fontFamily=Helvetica;fontSize=11;fontColor=#8F99AB;html=1;" value="02  BUILD" vertex="1">
+          <mxGeometry height="220" width="260" x="470" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="g2" parent="1" style="rounded=1;arcSize=6;dashed=1;dashPattern=5 4;fillColor=#8C8CAA;fillOpacity=8;strokeColor=#6B7488;strokeWidth=1;verticalAlign=top;align=left;spacingLeft=14;spacingTop=6;fontFamily=Helvetica;fontSize=11;fontColor=#8F99AB;html=1;" value="03  CONTROL" vertex="1">
+          <mxGeometry height="220" width="560" x="770" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="design" parent="1" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#1C2029;strokeColor=#235DC5;strokeWidth=1.5;fontColor=#F2F4F8;fontStyle=1;fontSize=15;fontFamily=Helvetica;" value="Design&lt;br&gt;&lt;font style=&quot;font-size:12px;font-weight:normal;&quot; color=&quot;#9AA3B2&quot;&gt;Select joints, preview 3D&lt;/font&gt;" vertex="1">
+          <mxGeometry height="64" width="180" x="26" y="158" as="geometry" />
+        </mxCell>
+        <mxCell id="export" parent="1" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#1C2029;strokeColor=#235DC5;strokeWidth=1.5;fontColor=#F2F4F8;fontStyle=1;fontSize=15;fontFamily=Helvetica;" value="Export&lt;br&gt;&lt;font color=&quot;#9aa3b2&quot;&gt;&lt;span style=&quot;font-size: 12px; font-weight: 400;&quot;&gt;Software and Assembly BOM&lt;/span&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="64" width="180" x="236" y="158" as="geometry" />
+        </mxCell>
+        <mxCell id="install" parent="1" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#1C2029;strokeColor=#235DC5;strokeWidth=1.5;fontColor=#F2F4F8;fontStyle=1;fontSize=15;fontFamily=Helvetica;" value="Install software&lt;br&gt;&lt;font color=&quot;#9aa3b2&quot;&gt;&lt;span style=&quot;font-size: 12px; font-weight: 400;&quot;&gt;Load export onto the robot&lt;/span&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="64" width="210" x="495" y="118" as="geometry" />
+        </mxCell>
+        <mxCell id="hardware" parent="1" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#1C2029;strokeColor=#8F99AB;strokeWidth=1.5;fontColor=#F2F4F8;fontStyle=1;fontSize=15;fontFamily=Helvetica;" value="Make hardware&lt;br&gt;&lt;font style=&quot;font-size: 12px; font-weight: normal;&quot; color=&quot;#9AA3B2&quot;&gt;Order, manufacture, assemble&lt;/font&gt;" vertex="1">
+          <mxGeometry height="64" width="210" x="495" y="198" as="geometry" />
+        </mxCell>
+        <mxCell id="sim" parent="1" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#1C2029;strokeColor=#235DC5;strokeWidth=1.5;fontColor=#F2F4F8;fontStyle=1;fontSize=15;fontFamily=Helvetica;" value="Simulate&lt;br&gt;&lt;font style=&quot;font-size: 12px; font-weight: normal;&quot; color=&quot;#9AA3B2&quot;&gt;Gazebo sim using cora_desktop&lt;/font&gt;" vertex="1">
+          <mxGeometry height="64" width="510" x="795" y="118" as="geometry" />
+        </mxCell>
+        <mxCell id="run" parent="1" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#235DC5;strokeColor=#235DC5;strokeWidth=1.5;fontColor=#F2F4F8;fontStyle=1;fontSize=15;fontFamily=Helvetica;" value="Run on real robot&lt;br&gt;&lt;font color=&quot;#c9d3ff&quot;&gt;&lt;span style=&quot;font-size: 12px; font-weight: 400;&quot;&gt;Using real robot with ROS interface or CODI&lt;/span&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="64" width="510" x="795" y="198" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" edge="1" parent="1" source="design" style="edgeStyle=orthogonalEdgeStyle;rounded=1;curved=0;html=1;strokeColor=#235DC5;strokeWidth=1.5;endArrow=block;endFill=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontFamily=Helvetica;" target="export">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="export" style="edgeStyle=orthogonalEdgeStyle;rounded=1;curved=0;html=1;strokeColor=#235DC5;strokeWidth=1.5;endArrow=block;endFill=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontFamily=Helvetica;" target="install">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="450" y="190" />
+              <mxPoint x="450" y="150" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e3" edge="1" parent="1" source="export" style="edgeStyle=orthogonalEdgeStyle;rounded=1;curved=0;html=1;strokeColor=#8F99AB;strokeWidth=1.5;endArrow=block;endFill=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontFamily=Helvetica;" target="hardware">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="450" y="190" />
+              <mxPoint x="450" y="230" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e4" edge="1" parent="1" source="export" style="edgeStyle=orthogonalEdgeStyle;rounded=1;curved=0;html=1;strokeColor=#235DC5;strokeWidth=1.5;endArrow=block;endFill=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontFamily=Helvetica;" target="sim">
+          <mxGeometry relative="1" x="0.0015" as="geometry">
+            <Array as="points">
+              <mxPoint x="326" y="44" />
+              <mxPoint x="760" y="44" />
+              <mxPoint x="760" y="150" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e5" edge="1" parent="1" source="install" style="edgeStyle=orthogonalEdgeStyle;rounded=1;curved=0;html=1;strokeColor=#235DC5;strokeWidth=1.5;endArrow=none;endFill=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontFamily=Helvetica;" target="run">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="750" y="150" />
+              <mxPoint x="750" y="230" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e6" edge="1" parent="1" source="hardware" style="edgeStyle=orthogonalEdgeStyle;rounded=1;curved=0;html=1;strokeColor=#8F99AB;strokeWidth=1.5;endArrow=block;endFill=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontFamily=Helvetica;" target="run">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -4,6 +4,9 @@ This website is built using [Docusaurus](https://docusaurus.io/), a modern stati
 
 ## Installation
 
+Node.js 20 or newer is required. If you use `nvm`, run `nvm use` in this
+directory to select the version specified in `.nvmrc`.
+
 ```bash
 npm install
 ```

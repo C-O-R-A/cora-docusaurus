@@ -1,7 +1,30 @@
+---
+sidebar_position: 2
+title: Architecture
+---
+
+import {Runtime} from '@site/src/components/CoraDiagrams';
+
+<div className="cora-head">
+
+<p className="cora-eyebrow">Page 02 of 03</p>
+
 # Architecture
 
-CORA is a monorepo. The joint manifest schema sits at the centre —
-every other component reads from it.
+<p className="cora-intro">CORA is a monorepo. The joint manifest schema sits at the centre —
+every other component reads from it.</p>
+
+</div>
+
+:::warning[Alpha release]
+CORA is under active development. Package names and interfaces may still change before the release.
+:::
+
+## Runtime
+
+At runtime the desktop sends commands to the robot PC over Ethernet, and the robot PC drives each joint over CAN.
+
+<Runtime />
 
 ## Repository layout
 

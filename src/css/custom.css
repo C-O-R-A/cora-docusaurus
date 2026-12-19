@@ -1,31 +1,339 @@
 /**
- * Any CSS included here will be global. The classic template
- * bundles Infima by default. Infima is a CSS framework designed to
- * work well for content-centric websites.
+ * CORA docs theme.
+ * IBM Plex type, frosted glass panels over a soft glow, one blue accent, square corners.
  */
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap');
 
-/* You can override the default Infima variables here. */
 :root {
-  --ifm-color-primary: #1F6FEB;
-  --ifm-color-primary-dark: #1F6FEB;
-  --ifm-color-primary-darker: #1F6FEB;
-  --ifm-color-primary-darkest: #1F6FEB;
-  --ifm-color-primary-light: #1F6FEB;
-  --ifm-color-primary-lighter: #1F6FEB;
-  --ifm-color-primary-lightest: #1F6FEB;
-  --ifm-code-font-size: 75%;
-  --ifm-font-size-base: 80%;
-  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.1);
+  --cora-bg: #F4F4F7;
+  --cora-surface: #FFFFFF;
+  --cora-surface-2: #EAEBF0;
+  --cora-ink: #0D1017;
+  --cora-muted: #4F5563;
+  --cora-line: #DADCE4;
+  --cora-accent: #235DC5;
+  --cora-on-accent: #FFFFFF;
+  --cora-accent-tint: rgba(35, 93, 197, 0.10);
+  --cora-hard: #0D1017;
+  --cora-shadow-c: #235DC5;
+  --cora-sel-bg: #0D1017;
+  --cora-sel-ink: #FFFFFF;
+  --cora-dot: #CDCFD9;
+  --cora-glass: rgba(255, 255, 255, 0.58);
+  --cora-glass-strong: rgba(255, 255, 255, 0.76);
+  --cora-glass-edge: rgba(13, 16, 23, 0.14);
+  --cora-glass-hi: rgba(255, 255, 255, 0.9);
+  --cora-glass-shadow: 0 10px 30px rgba(13, 16, 30, 0.12);
+  --cora-top-bg: #0D1017;
+  --cora-top-glass: rgba(13, 16, 23, 0.76);
+  --cora-top-ink: #F2F4FB;
+  --cora-top-muted: #B6BBCB;
+  --cora-top-edge: #3A3F50;
+  --cora-code-glass: rgba(13, 16, 23, 0.86);
+  --cora-glow-1: rgba(35, 93, 197, 0.24);
+  --cora-glow-2: rgba(60, 160, 255, 0.18);
+  --cora-glow-3: rgba(130, 110, 255, 0.16);
+  --cora-blur: blur(16px) saturate(1.5);
+  --cora-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  --ifm-color-primary: #235DC5;
+  --ifm-color-primary-dark: #1F53B1;
+  --ifm-color-primary-darker: #1C4DA6;
+  --ifm-color-primary-darkest: #17418C;
+  --ifm-color-primary-light: #3F72D0;
+  --ifm-color-primary-lighter: #5684D9;
+  --ifm-color-primary-lightest: #7FA2E5;
+
+  --ifm-font-family-base: 'IBM Plex Sans', system-ui, -apple-system, 'Segoe UI', Arial, sans-serif;
+  --ifm-heading-font-family: var(--ifm-font-family-base);
+  --ifm-font-family-monospace: var(--cora-mono);
+  --ifm-background-color: var(--cora-bg);
+  --ifm-background-surface-color: var(--cora-surface);
+  --ifm-font-color-base: var(--cora-ink);
+  --ifm-heading-color: var(--cora-ink);
+  --ifm-heading-font-weight: 700;
+  --ifm-h1-font-size: 3.5rem;
+  --ifm-h2-font-size: 2rem;
+  --ifm-h3-font-size: 1.25rem;
+  --ifm-line-height-base: 1.65;
+  --ifm-link-color: var(--cora-accent);
+  --ifm-code-font-size: 88%;
+  --ifm-code-background: var(--cora-accent-tint);
+  --ifm-code-border-radius: 0;
+  --ifm-code-padding-vertical: 0.1rem;
+  --ifm-code-padding-horizontal: 0.4rem;
+  --ifm-global-radius: 0;
+  --ifm-button-border-radius: 0;
+  --ifm-navbar-height: 78px;
+  --ifm-navbar-background-color: var(--cora-top-glass);
+  --ifm-navbar-link-color: var(--cora-top-muted);
+  --ifm-navbar-link-hover-color: #FFFFFF;
+  --ifm-navbar-link-active-color: #FFFFFF;
+  --ifm-navbar-shadow: none;
+  --ifm-footer-background-color: var(--cora-top-bg);
+  --ifm-toc-border-color: var(--cora-line);
+  --ifm-table-border-color: var(--cora-line);
+  --ifm-table-background: transparent;
+  --ifm-table-stripe-background: transparent;
+  --ifm-table-head-background: transparent;
+  --ifm-menu-color: var(--cora-ink);
+  --ifm-menu-color-background-hover: var(--cora-surface-2);
+  --ifm-menu-color-background-active: var(--cora-surface-2);
+  --docusaurus-highlighted-code-line-bg: rgba(255, 255, 255, 0.08);
 }
 
-/* For readability concerns, you should choose a lighter palette in dark mode. */
 [data-theme='dark'] {
-  --ifm-color-primary: #58A6FF;
-  --ifm-color-primary-dark: #58A6FF;
-  --ifm-color-primary-darker: #58A6FF;
-  --ifm-color-primary-darkest: #58A6FF;
-  --ifm-color-primary-light: #58A6FF;
-  --ifm-color-primary-lighter: #58A6FF;
-  --ifm-color-primary-lightest: #58A6FF;
-  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.3);
+  --cora-bg: #0A0B10;
+  --cora-surface: #12141C;
+  --cora-surface-2: #191C27;
+  --cora-ink: #EEF0F6;
+  --cora-muted: #A9AEBF;
+  --cora-line: #252936;
+  --cora-accent: #235DC5;
+  --cora-accent-tint: rgba(35, 93, 197, 0.20);
+  --cora-hard: #5B6178;
+  --cora-shadow-c: #235DC5;
+  --cora-sel-bg: #EEF0F6;
+  --cora-sel-ink: #0A0B10;
+  --cora-dot: #1C1F2B;
+  --cora-glass: rgba(20, 23, 33, 0.55);
+  --cora-glass-strong: rgba(20, 23, 33, 0.74);
+  --cora-glass-edge: rgba(255, 255, 255, 0.14);
+  --cora-glass-hi: rgba(255, 255, 255, 0.10);
+  --cora-glass-shadow: 0 10px 34px rgba(0, 0, 0, 0.45);
+  --cora-top-bg: #07080C;
+  --cora-top-glass: rgba(7, 8, 12, 0.72);
+  --cora-top-edge: #2E3342;
+  --cora-code-glass: rgba(4, 5, 8, 0.82);
+  --cora-glow-1: rgba(35, 93, 197, 0.30);
+  --cora-glow-2: rgba(60, 160, 255, 0.14);
+  --cora-glow-3: rgba(130, 110, 255, 0.16);
+
+  --ifm-color-primary: #8CB7F4;
+  --ifm-color-primary-dark: #79A8EC;
+  --ifm-color-primary-darker: #6FA0E8;
+  --ifm-color-primary-darkest: #5A8DDA;
+  --ifm-color-primary-light: #A0C3F7;
+  --ifm-color-primary-lighter: #B0CCF8;
+  --ifm-color-primary-lightest: #D3E4FC;
+  --ifm-link-color: #8CB7F4;
+  --docusaurus-highlighted-code-line-bg: rgba(255, 255, 255, 0.12);
+}
+
+/* No backdrop-filter support: fall back to near-solid panels so text stays readable */
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  :root { --cora-glass: rgba(255, 255, 255, 0.92); --cora-glass-strong: rgba(255, 255, 255, 0.96); --cora-top-glass: #0D1017; --cora-code-glass: #0D1017; }
+  [data-theme='dark'] { --cora-glass: rgba(20, 23, 33, 0.94); --cora-glass-strong: rgba(20, 23, 33, 0.97); --cora-top-glass: #07080C; --cora-code-glass: #040508; }
+}
+
+/* ---------- page background: soft glow plus faint dot grid ---------- */
+html { background-color: var(--ifm-background-color); }
+body { background: transparent; }
+body::before,
+body::after { content: ''; position: fixed; inset: 0; z-index: -1; pointer-events: none; }
+body::before {
+  background:
+    radial-gradient(60vw 50vh at 88% -5%, var(--cora-glow-1), transparent 70%),
+    radial-gradient(45vw 45vh at -5% 45%, var(--cora-glow-2), transparent 70%),
+    radial-gradient(55vw 50vh at 65% 105%, var(--cora-glow-3), transparent 70%);
+}
+body::after {
+  background-image: radial-gradient(var(--cora-dot) 1.2px, transparent 1.2px);
+  background-size: 24px 24px;
+  -webkit-mask-image: linear-gradient(to bottom, #000, transparent 85%);
+  mask-image: linear-gradient(to bottom, #000, transparent 85%);
+}
+
+:focus-visible { outline: 3px solid var(--cora-accent); outline-offset: 2px; }
+.navbar :focus-visible, .footer :focus-visible { outline-color: var(--cora-accent); }
+
+/* ---------- navbar ---------- */
+.navbar {
+  background: var(--cora-top-glass);
+  -webkit-backdrop-filter: blur(16px) saturate(1.6);
+  backdrop-filter: blur(16px) saturate(1.6);
+  box-shadow: inset 0 -2px 0 var(--cora-accent);
+  color: var(--cora-top-ink);
+}
+.navbar__logo { height: 36px; width: 36px; margin-right: 0.6rem; }
+.navbar__title { font-weight: 700; font-size: 1.5rem; letter-spacing: 0.01em; color: var(--cora-top-ink); }
+.navbar__items .navbar__link {
+  font-family: var(--cora-mono); font-weight: 500; font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.07em;
+}
+/* Desktop only: below 997px Infima hides these links and moves them into the mobile sidebar */
+@media (min-width: 997px) {
+  .navbar__items .navbar__link { display: flex; align-items: center; height: var(--ifm-navbar-height); padding-top: 0; padding-bottom: 0; }
+}
+.navbar__link--active { box-shadow: inset 0 -3px 0 var(--cora-accent); color: #FFFFFF; }
+.navbar .clean-btn, .navbar svg { color: var(--cora-top-ink); }
+.navbar-sidebar { background: var(--cora-top-bg); }
+.navbar-sidebar .menu__link { color: var(--cora-top-ink); }
+
+/* ---------- docs layout: fill the space next to the sidebar instead of a centered 1320px column ---------- */
+main[class*='docMainContainer'] > .container {
+  max-width: none;
+  padding-left: clamp(1rem, 3vw, 3rem);
+  padding-right: clamp(1rem, 3vw, 3rem);
+}
+
+/* ---------- sidebar and toc ---------- */
+.theme-doc-sidebar-container {
+  background: var(--cora-glass);
+  -webkit-backdrop-filter: var(--cora-blur);
+  backdrop-filter: var(--cora-blur);
+  border-right: 1px solid var(--cora-glass-edge);
+}
+.menu__link { font-weight: 500; }
+.menu__link--active:not(.menu__link--sublist) { background: var(--cora-sel-bg); color: var(--cora-sel-ink); font-weight: 600; }
+.menu__link--active:not(.menu__link--sublist):hover { background: var(--cora-sel-bg); color: var(--cora-sel-ink); }
+.table-of-contents__link { color: var(--cora-muted); }
+.table-of-contents__link:hover, .table-of-contents__link--active { color: var(--cora-ink); }
+.table-of-contents__link--active { font-weight: 600; }
+.table-of-contents {
+  padding: 1rem;
+  background: var(--cora-glass);
+  border: 1px solid var(--cora-glass-edge);
+  -webkit-backdrop-filter: var(--cora-blur);
+  backdrop-filter: var(--cora-blur);
+  box-shadow: var(--cora-glass-shadow), inset 0 1px 0 var(--cora-glass-hi);
+}
+.breadcrumbs__link {
+  background: transparent; color: var(--cora-muted); border-radius: 0;
+  font-family: var(--cora-mono); font-weight: 500; font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.1em;
+}
+.breadcrumbs__item--active .breadcrumbs__link { background: transparent; color: var(--cora-ink); }
+
+/* ---------- headings and page head ---------- */
+.markdown h1 { font-size: clamp(2.4rem, 5.6vw, 4rem); line-height: 1.05; letter-spacing: -0.025em; text-wrap: balance; }
+.markdown > header:first-child,
+.markdown > h1:first-child {
+  margin: 0 0 1.75rem;
+  padding: clamp(1.25rem, 4vw, 2.25rem);
+  background: var(--cora-glass);
+  border: 1px solid var(--cora-glass-edge);
+  -webkit-backdrop-filter: var(--cora-blur);
+  backdrop-filter: var(--cora-blur);
+  box-shadow: var(--cora-glass-shadow), inset 0 1px 0 var(--cora-glass-hi);
+}
+.markdown > header:first-child::before,
+.markdown > h1:first-child::before {
+  content: 'CORA DOCUMENTATION';
+  display: inline-block;
+  margin-bottom: 1rem;
+  padding: 3px 10px;
+  background: var(--cora-accent);
+  color: var(--cora-on-accent);
+  font-family: var(--cora-mono);
+  font-weight: 600;
+  font-size: 0.75rem;
+  line-height: 1.5;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+}
+.markdown > header:first-child h1,
+.markdown > h1:first-child { margin-top: 0; }
+.markdown > header:first-child h1 { margin-bottom: 0; }
+.markdown h2 {
+  margin-top: 3.5rem; padding-top: 0.9rem; border-top: 2px solid var(--cora-ink);
+  font-size: clamp(1.65rem, 3.4vw, 2rem); line-height: 1.12; letter-spacing: -0.02em; text-wrap: balance;
+}
+.markdown h3 { font-size: 1.25rem; font-weight: 700; color: var(--cora-ink); }
+
+.cora-head {
+  margin-bottom: 1.75rem; padding: clamp(1.25rem, 4vw, 2.25rem);
+  background: var(--cora-glass); border: 1px solid var(--cora-glass-edge);
+  -webkit-backdrop-filter: var(--cora-blur); backdrop-filter: var(--cora-blur);
+  box-shadow: var(--cora-glass-shadow), inset 0 1px 0 var(--cora-glass-hi);
+}
+.cora-head h1 { margin: 0; }
+.cora-eyebrow {
+  display: inline-block; margin: 0 0 1rem; padding: 3px 10px;
+  background: var(--cora-accent); color: var(--cora-on-accent);
+  font-family: var(--cora-mono); font-weight: 600; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.14em;
+}
+.cora-intro { margin: 1.25rem 0 0; max-width: 62ch; font-weight: 500; font-size: clamp(1.1rem, 2.1vw, 1.3rem); line-height: 1.5; color: var(--cora-ink); }
+.cora-spec { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(150px, 100%), 1fr)); gap: 10px; margin: 1.75rem 0 0; }
+.cora-spec > div {
+  display: flex; flex-direction: column; gap: 2px; padding: 12px 14px;
+  background: var(--cora-glass-strong); border: 1px solid var(--cora-glass-edge);
+  -webkit-backdrop-filter: var(--cora-blur); backdrop-filter: var(--cora-blur);
+}
+.cora-spec dt { font-family: var(--cora-mono); font-weight: 500; font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.12em; color: var(--cora-muted); }
+.cora-spec dd { margin: 0; font-weight: 700; font-size: 1.05rem; line-height: 1.25; color: var(--cora-ink); }
+
+/* ---------- tables ---------- */
+.markdown table {
+  display: table; width: 100%; background: var(--cora-glass); border: 1px solid var(--cora-glass-edge);
+  -webkit-backdrop-filter: var(--cora-blur); backdrop-filter: var(--cora-blur);
+  box-shadow: var(--cora-glass-shadow), inset 0 1px 0 var(--cora-glass-hi);
+}
+.markdown table thead tr { background: var(--cora-top-glass); border-bottom: 0; }
+.markdown table th {
+  background: transparent; color: var(--cora-top-ink); text-align: left; white-space: nowrap; border: 0;
+  font-family: var(--cora-mono); font-weight: 600; font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.12em;
+}
+.markdown table td { border: 0; border-top: 1px solid var(--cora-line); }
+.markdown table tr { background: transparent; border: 0; }
+.markdown table tr:nth-child(2n) { background: transparent; }
+.markdown img { background: transparent; border: 0; }
+
+/* ---------- code ---------- */
+.theme-code-block {
+  background: var(--cora-code-glass); border: 1px solid var(--cora-glass-edge); border-radius: 0;
+  -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); box-shadow: var(--cora-glass-shadow);
+}
+.theme-code-block pre, pre.prism-code { background: transparent !important; border-radius: 0; font-family: var(--cora-mono); }
+.theme-code-block [class*='codeBlockTitle'] {
+  background: transparent; color: var(--cora-top-muted); border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+  font-family: var(--cora-mono); font-weight: 500; font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.14em;
+}
+
+/* ---------- admonitions: label plate on top, glass body ---------- */
+.theme-admonition {
+  --ifm-alert-background-color: transparent; --ifm-alert-border-color: var(--cora-glass-edge);
+  padding: 0; margin: 1.75rem 0; border: 1px solid var(--cora-glass-edge); border-radius: 0; overflow: hidden;
+  background: var(--cora-glass); color: var(--cora-ink);
+  -webkit-backdrop-filter: var(--cora-blur); backdrop-filter: var(--cora-blur);
+  box-shadow: var(--cora-glass-shadow), inset 0 1px 0 var(--cora-glass-hi);
+}
+.theme-admonition [class*='admonitionHeading'] {
+  display: flex; align-items: center; justify-content: space-between; gap: 12px; margin: 0; padding: 6px 12px;
+  background: var(--cora-accent); color: var(--cora-on-accent);
+  font-family: var(--cora-mono); font-weight: 600; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.12em;
+}
+.theme-admonition [class*='admonitionIcon'] { display: none; }
+.theme-admonition [class*='admonitionContent'] { padding: 14px 16px; }
+.theme-admonition [class*='admonitionContent'] > :last-child { margin-bottom: 0; }
+/* Infima tints inline code with the alert color; keep the single blue accent instead */
+.theme-admonition code { background: var(--cora-accent-tint); border-color: var(--cora-glass-edge); }
+.theme-admonition-warning [class*='admonitionHeading'],
+.theme-admonition-danger [class*='admonitionHeading'],
+.theme-admonition-caution [class*='admonitionHeading'] { background: var(--cora-top-bg); color: var(--cora-top-ink); }
+.theme-admonition-warning [class*='admonitionHeading']::after,
+.theme-admonition-danger [class*='admonitionHeading']::after,
+.theme-admonition-caution [class*='admonitionHeading']::after {
+  content: ''; flex: 0 0 96px; height: 10px;
+  background: repeating-linear-gradient(-45deg, var(--cora-accent) 0 6px, transparent 6px 12px);
+}
+
+/* ---------- pagination and footer ---------- */
+.pagination-nav__link {
+  border: 1px solid var(--cora-glass-edge); border-radius: 0; background: var(--cora-glass);
+  -webkit-backdrop-filter: var(--cora-blur); backdrop-filter: var(--cora-blur);
+  box-shadow: var(--cora-glass-shadow), inset 0 1px 0 var(--cora-glass-hi);
+}
+.pagination-nav__link:hover { border-color: var(--cora-sel-bg); transform: translateY(-3px); }
+.pagination-nav__sublabel { font-family: var(--cora-mono); font-weight: 500; font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.12em; color: var(--cora-muted); }
+.pagination-nav__label { font-weight: 700; }
+
+.footer {
+  background: var(--cora-top-glass); color: var(--cora-top-ink);
+  -webkit-backdrop-filter: blur(16px) saturate(1.6); backdrop-filter: blur(16px) saturate(1.6);
+  border-top: 3px solid var(--cora-accent);
+}
+.footer__copyright { font-family: var(--cora-mono); font-weight: 500; font-size: 0.78rem; color: var(--cora-top-muted); }
+.cora-foot-big { display: inline-block; font-family: var(--ifm-font-family-base); margin-bottom: 1.25rem; font-weight: 700; font-size: clamp(2rem, 6vw, 4rem); line-height: 1; letter-spacing: -0.02em; color: var(--cora-top-ink); }
+
+@media (prefers-reduced-motion: no-preference) {
+  .pagination-nav__link { transition: transform 0.12s ease, border-color 0.12s ease; }
 }

@@ -1,0 +1,43 @@
+---
+sidebar_position: 1
+title: Quickstart
+---
+
+import {StageStrip, Stack} from '@site/src/components/CoraDiagrams';
+
+<div className="cora-head">
+
+<p className="cora-eyebrow">Page 01 of 03</p>
+
+# Quickstart
+
+<p className="cora-intro">CORA (Collaborative Open Robotic Arms) is a modular cobot platform. Design your arm in the configurator, generate matching CAD and ROS 2 software automatically, build it, and run it.</p>
+
+<dl className="cora-spec">
+  <div><dt>Runtime</dt><dd>ROS 2 Jazzy LTS</dd></div>
+  <div><dt>Planning</dt><dd>MoveIt 2</dd></div>
+  <div><dt>Field bus</dt><dd>CAN, 250 kbps</dd></div>
+  <div><dt>Python SDK</dt><dd>CoDI</dd></div>
+</dl>
+
+</div>
+
+:::warning[Alpha release]
+CORA is under active development. The hardware is still being worked on and the software is nearly stable. We aim to release around December 2026.
+:::
+
+## Three stages
+
+Every CORA arm goes through the same three stages. Each card links to the docs for that stage.
+
+<StageStrip />
+
+## System stack
+
+Each layer reads from the one above it. The joint selection you make in the configurator ends up in the robot description, the planning config and the motor driver setup.
+
+<Stack />
+
+## Next
+
+[Architecture](./architecture.mdx) shows how the desktop, the robot PC and the joints talk to each other. [Workflow](./workflow.mdx) walks through the steps from configuration to running hardware.
