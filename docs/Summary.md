@@ -2,6 +2,8 @@
 sidebar_position: 1
 ---
 
+import ModelViewer from '@site/src/components/ModelViewer';
+
 # Summary
 
 CORA (Collaborative Open Robotic Arms) is an open source, modular cobot platform that is easy to set up and use, so you can focus on your research and development instead of on the robot. You design your arm in the configurator, generate matching CAD and ROS 2 software automatically, build it, and run it.
@@ -13,6 +15,10 @@ CORA is under active development. The hardware is actively being worked on and t
 ## What is CORA?
 
 CORA is a robotic arm platform built from interchangeable joints. Each joint can be swapped for another one with minimal effort, so the same parts can be recombined into many different arms. The on-board software reconfigures itself to match the arm you built, so the model, the motion planning and the controllers always agree with the real hardware.
+
+<ModelViewer src="corafull.glb" alt="A fully assembled CORA arm" autoRotate />
+
+<ModelViewer src="cora_arm_configs.glb" alt="The same CORA joints recombined into different arm configurations" animated />
 
 The project is open source. The hardware designs, the ROS 2 packages and the Python SDK are all public, and you are free to use, change and extend them.
 

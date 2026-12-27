@@ -3,6 +3,8 @@ sidebar_position: 2
 title: CORA Configurator
 ---
 
+import ModelViewer from '@site/src/components/ModelViewer';
+
 # CORA Configurator
 
 The configurator describes a CORA arm before it is built. Select the joints
@@ -14,6 +16,8 @@ build files used by the software and hardware workflows.
 CORA is under active development. The configurator and its generated file
 formats may change before release.
 :::
+
+<ModelViewer src="cora_modular_morphs.glb" alt="Modular CORA joints rearranging into a new arm" animated />
 
 ## Configure an arm
 
