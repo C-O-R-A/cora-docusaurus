@@ -18,7 +18,7 @@ CORA is a robotic arm platform built from interchangeable joints. Each joint can
 
 <ModelViewer src="corafull.glb" alt="A fully assembled CORA arm" autoRotate />
 
-<ModelViewer src="cora_arm_configs.glb" alt="The same CORA joints recombined into different arm configurations" animated />
+<ModelViewer src="cora_modular_morphs.glb" alt="The same CORA joints recombined into different arm configurations" animated />
 
 The project is open source. The hardware designs, the ROS 2 packages and the Python SDK are all public, and you are free to use, change and extend them.
 
